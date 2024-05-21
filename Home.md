@@ -21,3 +21,5 @@ Also this is just the first repo under this orga, so perhaps I want to keep the 
 Well then ..
 
 .. I took "revokation".  Thats a wrong spelling.  Or perhaps a good one to chose.  We will see.
+
+Now the only thing left is how to organize this thingie to stay quick and dirty in future, too.
